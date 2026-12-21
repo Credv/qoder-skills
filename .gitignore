@@ -1,0 +1,7 @@
+*.token
+*.cookie
+.env
+.env.*
+*.log
+tmp/
+dist/
